@@ -1,4 +1,4 @@
-# Welcome to the OSAL-like wiki!
+# Welcome to the MOE wiki!
 ## Introduction
 Blablabla....
 
